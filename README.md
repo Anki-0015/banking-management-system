@@ -59,14 +59,48 @@ Account (Authorization: Bearer <JWT>):
 ## Frontend Usage
 Open `frontend/login.html` in a browser (or use a simple static server). After login the JWT is stored in `localStorage` and used for subsequent requests.
 
-## Notes / Improvements (Next Steps)
-- Serve frontend from Spring Boot (place under `resources/static`) if desired.
-- Add pagination for transactions.
-- Add unit/integration tests.
-- Improve error feedback on frontend (display server messages).
-- Add rate limiting / account lockout for security.
-- Encrypt sensitive configuration via environment variables or Vault.
-- Use Flyway or Liquibase for DB migrations.
 
-## Disclaimer
-This is an educational example and omits production-grade hardening (comprehensive validation, auditing, monitoring, etc.). Do not use as-is for real banking.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
